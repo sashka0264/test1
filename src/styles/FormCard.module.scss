@@ -1,0 +1,27 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.rangeValue {
+  font-size: 1.1rem;
+  color: #667eea;
+  font-weight: 600;
+}
